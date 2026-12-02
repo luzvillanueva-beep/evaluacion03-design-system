@@ -54,3 +54,25 @@ F --> G
 ## Referencia técnica
 
 - [Design Tokens Format Module 2025.10](https://www.designtokens.org/TR/2025.10/format/)
+
+## Bitácora de uso de IA
+
+| # | Pregunta | IA usada | ¿Qué propuso la IA? | Decisión | ¿Por qué? |
+|---|---|---|---|---|---|
+| 1 | P1 | Claude | Propuesta de paleta accesible para SaludTec | Corrigió | Se verificaron los contrastes con WebAIM. |
+| 2 | P1 | Claude | Cálculo de contrastes de los colores originales | Aceptó | Se compararon los resultados con las mediciones de WebAIM. |
+| 3 | P2 | Pendiente | Pendiente | Pendiente | Pendiente de verificación. |
+| 4 | P2 | Pendiente | Pendiente | Pendiente | Pendiente de verificación. |
+| 5 | P3 | Pendiente | Pendiente | Pendiente | Pendiente de verificación. |
+| 6 | P3 | Pendiente | Pendiente | Pendiente | Pendiente de verificación. |
+
+## Checklist de verificación
+
+- [ ] Criterio 1: pendiente de completar.
+- [ ] Criterio 2: pendiente de completar.
+- [ ] Criterio 3: pendiente de completar.
+- [ ] Criterio 4: pendiente de completar.
+- [ ] Criterio 5: pendiente de completar.
+- [ ] Criterio 6: pendiente de completar.
+- [ ] Criterio 7: pendiente de completar.
+- [ ] Criterio 8: pendiente de completar.
