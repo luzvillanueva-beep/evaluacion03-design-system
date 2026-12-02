@@ -50,3 +50,7 @@ F --> D
 D --> G[Screen Reservar cita]
 E --> G
 F --> G
+
+## Referencia técnica
+
+- [Design Tokens Format Module 2025.10](https://www.designtokens.org/TR/2025.10/format/)
