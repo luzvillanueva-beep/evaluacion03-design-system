@@ -1,0 +1,52 @@
+# Sistema de Diseño DS-SaludTec
+
+Sistema de diseño desarrollado para la Evaluación 04 del curso Diseño de Interfaces de Programación Avanzado.
+
+## Enlaces
+
+- Figma: [Agregar enlace de Figma]
+- Repositorio: https://github.com/luzvillanueva-beep/evaluacion03-design-system
+
+## Tecnologías y criterios
+
+![Figma](https://img.shields.io/badge/Figma-Design-purple)
+![WCAG](https://img.shields.io/badge/WCAG-2.2%20AA-green)
+![Estado](https://img.shields.io/badge/Estado-En%20desarrollo-yellow)
+
+## Índice
+
+- [P1: Fundamentos visuales](#p1-fundamentos-visuales)
+- [P2: Tipografía, espaciado y Button](#p2-tipografía-espaciado-y-button)
+- [P3: Input, Card y pantalla de prueba](#p3-input-card-y-pantalla-de-prueba)
+- [P4: Documentación y tokens](#p4-documentación-y-tokens)
+- [Registro de uso de IA](#registro-de-uso-de-ia)
+
+## P1: Fundamentos visuales
+
+Paleta de colores, contraste y design tokens.
+
+## P2: Tipografía, espaciado y Button
+
+Escala tipográfica, sistema de espaciado y componente Button.
+
+## P3: Input, Card y pantalla de prueba
+
+Componentes Input y Card, y pantalla Reservar cita.
+
+## P4: Documentación y tokens
+
+Documentación del sistema de diseño y exportación de tokens.
+
+## Diagrama de jerarquía
+
+```mermaid
+flowchart LR
+A[Primitives] --> B[Semantic Tokens]
+B --> C[Components]
+C --> D[Button]
+C --> E[Input]
+C --> F[Card]
+F --> D
+D --> G[Screen Reservar cita]
+E --> G
+F --> G
